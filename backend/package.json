@@ -1,0 +1,15 @@
+{
+  "name": "aws-modern-todo-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend Lambda สำหรับ AWS Modern Todo App",
+  "main": "src/index.mjs",
+  "scripts": {
+    "zip": "zip -r ../terraform/lambda.zip src/"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.450.0",
+    "@aws-sdk/lib-dynamodb": "^3.450.0",
+    "uuid": "^9.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "รายการสิ่งที่ต้องทำ",
+    "subtitle": "จัดการงานของคุณอย่างมีประสิทธิภาพ",
+    "addPlaceholder": "เพิ่มรายการใหม่...",
+    "addButton": "เพิ่ม",
+    "emptyState": "ยังไม่มีรายการ เริ่มเพิ่มสิ่งที่ต้องทำกันเลย!",
+    "completedCount": "เสร็จแล้ว {{count}} จาก {{total}} รายการ",
+    "deleteConfirm": "ลบรายการนี้?",
+    "loading": "กำลังโหลด...",
+    "error": "เกิดข้อผิดพลาด กรุณาลองใหม่",
+    "langSwitch": "EN",
+    "allTasks": "ทั้งหมด",
+    "activeTasks": "ยังไม่เสร็จ",
+    "completedTasks": "เสร็จแล้ว",
+    "footer": "สร้างด้วย AWS Serverless + React"
+  }
+}

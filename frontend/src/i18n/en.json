@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "Todo List",
+    "subtitle": "Manage your tasks efficiently",
+    "addPlaceholder": "Add a new task...",
+    "addButton": "Add",
+    "emptyState": "No tasks yet. Start adding something!",
+    "completedCount": "{{count}} of {{total}} completed",
+    "deleteConfirm": "Delete this task?",
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "langSwitch": "TH",
+    "allTasks": "All",
+    "activeTasks": "Active",
+    "completedTasks": "Completed",
+    "footer": "Built with AWS Serverless + React"
+  }
+}
